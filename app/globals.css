@@ -380,3 +380,12 @@
     @apply text-16 font-semibold text-black-2 max-xl:hidden;
   }
 }
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+  html {
+    @apply font-inter;
+  }
+}
